@@ -9,5 +9,7 @@ The application is implemented using windows form with code re-usability and mai
   * a closer review on the component relationships concludes that relying on inheritance heavily will create a deep level of class hierarchy that will become hard to manage and maintain;  
   * for instance, all calculators and most converters must handle number input, but each converter displays output differently; in addition to that, all calculators need to handle arithmetic operations but not necessarily in the same way, or partially the same (consider standard vs scientific calculator); and they may or may not display output in the same way. As more types of calculators/converters being added to the support list, the class hierarchy will be unnecessarily complex and hard to manage.
   * strategy pattern allows easy injections to composite different classes as needed using a minimal set of services. This leads to less code duplication and enhance code re-usability;
-  * it also results in a system with low coupling, which allows easier refactor/re-implementation of a particular module/service.
+  * it also results in a system with low coupling, which allows easier refactor/re-implementation of a particular [module/service][modules].
   * the low coupling also allows easier unit-testing and providing mock/fake objects for testing.
+
+[modules]: Module
