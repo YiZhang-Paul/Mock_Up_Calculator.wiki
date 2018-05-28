@@ -12,4 +12,4 @@ The application is implemented using windows form with code re-usability and mai
   * it also results in a system with low coupling, which allows easier refactor/re-implementation of a particular [module/service][modules].
   * the low coupling also allows easier unit-testing and providing mock/fake objects for testing.
 
-[modules]: Module
+[modules]: Modules
