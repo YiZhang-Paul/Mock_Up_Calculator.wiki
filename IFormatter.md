@@ -1,3 +1,3 @@
 Namespace: FormatterClassLibrary
 
-Description: Allow string-based formatting for later display or processing.
+Description: Allow **string-based** formatting for later display or processing.
