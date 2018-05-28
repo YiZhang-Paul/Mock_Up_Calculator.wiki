@@ -1,6 +1,6 @@
 Namespace: UtilityClassLibrary
 
-Description: Disable specified button control.
+Description: Disables specified button control.
 
 Parameters | Description
 :- | :-
