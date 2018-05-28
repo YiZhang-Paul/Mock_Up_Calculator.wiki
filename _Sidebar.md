@@ -2,7 +2,7 @@
 * [Overall Design](Overview "Overview")
 ### Documentation
 * [Main Application](Main_Application "Main Application")
-* Modules
+* [Modules](Modules "Modules")
   * [Calculator](Calculators "Calculator")
   * [Converter](Converters "Converter")
   * [Expression](Expressions "Expression Handling")
