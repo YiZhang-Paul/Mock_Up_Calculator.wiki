@@ -1,3 +1,5 @@
+Classes in Formatter Class Library mainly deal with formatting output (such as calculation results or math expressions) for better display through transforming received input into formats that are more readable, easy to work with.
+
 Name | Type | Description
 :- | :- | :-
 [IFormatter](IFormatter "IFormatter Interface") | Interface | formatter interface
