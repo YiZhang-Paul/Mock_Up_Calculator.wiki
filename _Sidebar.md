@@ -1,7 +1,7 @@
 ### About the Project
 * [Overall Design](Overview)
 ### Documentation
-* [Main Application](Main Application)
+* [Main Application](Main_Application)
 * Class Libraries
   * [Calculator](Calculators)
   * [Converter](Converters)
