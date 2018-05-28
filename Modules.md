@@ -1,14 +1,14 @@
 * [Calculator](Calculators "Calculator")  
 
-  \- handles calculator logic including arithmetic operations and memory storage/manipulation, etc;
+  \- handles logic including arithmetic operations and memory manipulation, etc;
 
 * [Converter](Converters "Converter")  
 
-  \- handles unit conversion and mappings between operator and corresponding code (a number);
+  \- handles unit conversion and mappings between operator and its code (a number);
 
 * [Expression](Expressions "Expression Handling")  
 
-  \- handles math expression building, parsing (into a parse tree) and evaluation/calculation;
+  \- handles expression building, parsing (into parse tree) and evaluation;
 
 * [Formatter](Formatters "Formatter")
 
@@ -20,7 +20,7 @@
 
 * [User Control](User_Controls "User Control")
 
-  \- a collection of user-defined controls (such as numerical keypad, output display, etc.);
+  \- a collection of user-defined controls (e.g, numerical keypad, output display, etc);
 
 * [Utility](Utility "Utilities")
 
