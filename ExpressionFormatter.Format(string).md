@@ -18,7 +18,7 @@ ArgumentException | _expression_ is not a valid math expression
 Examples: 
 
 ```cs
-var unarys = new HashSet\<string>() { "fact", "sin", "log" };
+var unarys = new HashSet<string>() { "fact", "sin", "log" };
 var formatter = new ExpressionFormatter(unarys);
 
 Console.WriteLine(formatter.Format("8 % 4"));              //8 % 4 since there is no unary operator
