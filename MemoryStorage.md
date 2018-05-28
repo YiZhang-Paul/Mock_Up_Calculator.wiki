@@ -10,9 +10,9 @@ MemoryStorage() | Initializes an instance of MemoryStorage class
 
 **Properties** | Usage
 :- | :-
-Size | get total number of values currently held in storage
-Last | get most recent value stored in storage
-[Values](MemoryStorage.Values) | get a copy of all values currently held in storage
+Size\<int> | get total number of values currently held in storage
+Last\<decimal> | get most recent value stored in storage
+[Values\<decimal[]>](MemoryStorage.Values) | get a copy of all values currently held in storage
 
 **Methods** | Usage
 :- | :-
