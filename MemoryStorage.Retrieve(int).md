@@ -18,11 +18,11 @@ Examples:
 
 ```cs
 decimal[] values = { 1, 3, 5, 7 };
-var storage = new MemoryStorage(values); // now contains [1, 3, 5, 7]
+var storage = new MemoryStorage(values); //now contains [1, 3, 5, 7]
 
-Console.WriteLine(storage.Retrieve(0)); // 1
-Console.WriteLine(storage.Retrieve(1)); // 3
-Console.WriteLine(storage.Retrieve(2)); // 5
-Console.WriteLine(storage.Retrieve(3)); // 7
-Console.WriteLine(storage.Retrieve(-1)); // will throw exception
+Console.WriteLine(storage.Retrieve(0));  //1
+Console.WriteLine(storage.Retrieve(1));  //3
+Console.WriteLine(storage.Retrieve(2));  //5
+Console.WriteLine(storage.Retrieve(3));  //7
+Console.WriteLine(storage.Retrieve(-1)); //will throw exception
 ```
