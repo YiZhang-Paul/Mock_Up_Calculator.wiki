@@ -1,5 +1,5 @@
 Namespace: FormatterClassLibrary  
-Implements: IFormatter
+Implements: [IFormatter](IFormatter)
 
 Description: Format expressions to human-readable format.
 
