@@ -1,3 +1,3 @@
 Namespace: UtilityClassLibrary
 
-Description: Check input key type.
+Description: Check key type of specified input key.
