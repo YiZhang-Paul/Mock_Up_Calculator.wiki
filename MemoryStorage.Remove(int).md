@@ -18,10 +18,10 @@ Examples:
 
 ```cs
 decimal[] values = { 1, 3, 5, 7 };
-var storage = new MemoryStorage(values); // now contains [1, 3, 5, 7]
+var storage = new MemoryStorage(values); //now contains [1, 3, 5, 7]
 
-storage.Remove(0); // now contains [3, 5, 7]
-storage.Remove(1); // now contains [3, 7]
-storage.Remove(1); // now contains [3]
-storage.Remove(1); // will throw exception
+storage.Remove(0); //now contains [3, 5, 7]
+storage.Remove(1); //now contains [3, 7]
+storage.Remove(1); //now contains [3]
+storage.Remove(1); //will throw exception
 ```
