@@ -2,7 +2,7 @@ Namespace: FormatterClassLibrary
 
 Description: Format a number represented as string to include thousands separators.
 
-Parameters | Usage
+Parameters | Description
 :- | :-
 _number_\<string> | number to be formatted, represented as string 
 
@@ -10,7 +10,7 @@ Returns | Description
 :- | :-
 string | formatted number 
 
-Exceptions | Description
+Exceptions | Cause
 :- | :-
 ArgumentNullException | _number_ is null
 FormatException | _number_ is empty or does not represent valid number
