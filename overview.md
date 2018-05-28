@@ -11,5 +11,3 @@ The application is implemented using windows form with code re-usability and mai
   * strategy pattern allows easy injections to composite different classes as needed using a minimal set of services. This leads to less code duplication and enhance code re-usability;
   * it also results in a system with low coupling, which allows easier refactor/re-implementation of a particular module/service.
   * the low coupling also allows easier unit-testing and providing mock/fake objects for testing.
-
-For more details on the implementation of each module, please refer to the documentation section.
