@@ -1,12 +1,12 @@
 ### About the Project
-* [Overall Design](overview "Overview")
+* [Overall Design](Overview)
 ### Documentation
-* [Main Application](mainApplication.md "Main Application")
+* [Main Application](Main Application)
 * Class Libraries
-  * [Calculator](calculators.md "Calculator")
-  * [Converter](converters.md "Converter")
-  * [Expression](expressions.md "Expression")
-  * [Formatter](formatters.md "Formatter")
-  * [Storage](storages.md "Storage")
-  * [User Control](userControls.md "User Control")
-  * [Utility](utilities.md "Utility")
+  * [Calculator](Calculators)
+  * [Converter](Converters)
+  * [Expression](Expressions)
+  * [Formatter](Formatters)
+  * [Storage](Storages)
+  * [User Control](User Controls)
+  * [Utility](Utility)
