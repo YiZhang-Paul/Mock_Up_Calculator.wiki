@@ -1,6 +1,6 @@
 Namespace: UtilityClassLibrary
 
-Description: Check if specified button control is disabled.
+Description: Checks if specified button control is disabled.
 
 Parameters | Description
 :- | :-
