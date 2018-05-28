@@ -1,4 +1,4 @@
-Namespace: FormatterClassLibrary
+Namespace: FormatterClassLibrary  
 Implements: IFormatter
 
 Description: Format numbers to scientific notation.
