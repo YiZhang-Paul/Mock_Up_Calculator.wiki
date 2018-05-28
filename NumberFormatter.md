@@ -1,5 +1,5 @@
 Namespace: FormatterClassLibrary  
-Implements: IFormatter
+Implements: [IFormatter](IFormatter)
 
 Description: Format numbers to include thousands separators.
 
