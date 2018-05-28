@@ -13,7 +13,7 @@ string | formatted expression
 Exceptions | Cause
 :- | :-
 NullReferenceException | _expression_ is null
-ArgumentException | _expression_ is not a valid expression
+ArgumentException | _expression_ is not a valid math expression
 
 Examples: 
 
