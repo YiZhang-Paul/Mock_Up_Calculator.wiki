@@ -2,11 +2,11 @@
 [Overall Design](designOverview.md "Overview")
 ### Documentation
 * Class Libraries
- * [Calculator Class Library](calculators.md)
- * [Converter Class Library](converters.md)
- * [Expression Class Library](expressions.md)
- * [Formatter Class Library](formatters.md)
- * [Storage Class Library](storages.md)
- * [User Control Class Library](userControls.md)
- * [Utility Class Library](utilities.md)
+  * [Calculator](calculators.md)
+  * [Converter](converters.md)
+  * [Expression](expressions.md)
+  * [Formatter](formatters.md)
+  * [Storage](storages.md)
+  * [User Control](userControls.md)
+  * [Utility](utilities.md)
 * [Main Application](mainApplication.md)
