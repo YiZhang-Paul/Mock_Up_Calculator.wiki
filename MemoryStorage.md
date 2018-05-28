@@ -1,5 +1,5 @@
 Namespace: StorageClassLibrary  
-Implements: IMemoryStorage
+Implements: [IMemoryStorage](IMemoryStorage)
 
 Description: Stores, removes and manipulates stored decimal values in calculator memory.
 
