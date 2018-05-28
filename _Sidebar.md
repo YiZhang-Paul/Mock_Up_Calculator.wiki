@@ -1,5 +1,5 @@
 ### About the Project
-* [Overall Design](overview.md "Overview")
+* [Overall Design](overview "Overview")
 ### Documentation
 * [Main Application](mainApplication.md "Main Application")
 * Class Libraries
