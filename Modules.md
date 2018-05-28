@@ -1,10 +1,10 @@
 * [Calculator](Calculators "Calculator")  
 
-  \- handles internal logic for calculators including arithmetic operations, memory storage/manipulation, etc;
+  \- handles calculator logic including arithmetic operations and memory storage/manipulation, etc;
 
 * [Converter](Converters "Converter")  
 
-  \- handles unit conversions and conversion between operator and corresponding code (a number);
+  \- handles unit conversion and mappings between operator and corresponding code (a number);
 
 * [Expression](Expressions "Expression Handling")  
 
@@ -12,7 +12,7 @@
 
 * [Formatter](Formatters "Formatter")
 
-  \- handles formatting outputs to desired format;
+  \- handles output formatting for display;
 
 * [Storage](Storages "Storage")
 
@@ -20,8 +20,8 @@
 
 * [User Control](User_Controls "User Control")
 
-  \- a collection of user-defined controls (such as keypad, calculator display, etc.);
+  \- a collection of user-defined controls (such as numerical keypad, output display, etc.);
 
 * [Utility](Utility "Utilities")
 
-  \- helper classes for generic tasks.
+  \- class library for generic tasks.
