@@ -1,6 +1,6 @@
 Name | Type | Description
 :- | :- | :-
-IFormatter | Interface | formatter interface
-NumberFormatter | Class | format numbers with separators
-EngineeringFormatter | Class | format numbers to scientific notation
-ExpressionFormatter | Class | format expressions to human-readable format
+[IFormatter](IFormatter "IFormatter Interface") | Interface | formatter interface
+[NumberFormatter](NumberFormatter "Number Formatter") | Class | format numbers with separators
+[EngineeringFormatter](EngineeringFormatter "Engineering Formatter") | Class | format numbers to scientific notation
+[ExpressionFormatter](ExpressionFormatter "Expression Formatter") | Class | format expressions to human-readable format
