@@ -10,6 +10,6 @@ Returns | Description
 :- | :-
 bool | true when _input_ indicates a value input
 
-Remark:
+Remarks:
 
 A value input means any numeric value e.g. number 0 to 9, PI and decimal point.
