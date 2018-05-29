@@ -10,7 +10,7 @@ Description: Provides semantic mappings between operators and numeric values. i.
 **Methods** | Usage
 :- | :-
 [IsOperator(string)](OperatorConverter.IsOperator(string)) | check if a string is an operator
-[IsUnary(string)](OperatorConverter.IsUnary(string)) | check if an operator is a unary operator
 [IsBinary(string)](OperatorConverter.IsBinary(string)) | check if an operator is a binary operator
+[IsUnary(string)](OperatorConverter.IsUnary(string)) | check if an operator is a unary operator
 [ToValue(string)](OperatorConverter.ToValue(string)) | map an operator to numeric value
 [ToOperator(int)](OperatorConverter.ToOperator(int)) | map a numeric value to operator
