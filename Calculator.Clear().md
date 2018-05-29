@@ -1,6 +1,6 @@
 Namespace: CalculatorClassLibrary
 
-Description: Clears the content of calculator input buffer.
+Description: Clears all input and expressions in calculator.
 
 Returns | Description
 :- | :-
