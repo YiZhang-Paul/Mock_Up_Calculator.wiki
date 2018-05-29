@@ -1,7 +1,7 @@
 Namespace: UtilityClassLibrary  
 Implements: [IButtonTracker](IButtonTracker)
 
-Description: Track buttons' status (enabled/disabled);
+Description: Track button control's status (enabled/disabled);
 
 **Constructors** | Usage
 :- | :-
