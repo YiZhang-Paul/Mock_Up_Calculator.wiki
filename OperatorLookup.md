@@ -15,4 +15,4 @@ Unary\<HashSet\<string>> | all unary operators in lookup table
 
 Remarks:
 
-For a full list of supported operators, please refer to [here](OperatorList).
+For a full list of supported operators, please refer to [here](Operator%20List).
