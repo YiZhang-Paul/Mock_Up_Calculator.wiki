@@ -9,7 +9,7 @@ Description: Abstract base class of all calculators.
 
 **Properties** | Usage
 :- | :-
-[Input\<string>](Calculator.Input) | data held in calculator input buffer
+[Input\<string>](Calculator.Input) | get data held in calculator input buffer
 
 **Methods** | Usage
 :- | :-
