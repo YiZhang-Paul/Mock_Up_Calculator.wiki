@@ -9,9 +9,9 @@ ButtonTracker() | Initializes an instance of ButtonTracker class
 
 **Methods** | Usage
 :- | :-
-[IsDisabled(Button)](ButtonTracker.IsDisabled(Button)) | check if a button is disabled
 [Disable(Button)](ButtonTracker.Disable(Button)) | disable specified button
 [Enable(Button)](ButtonTracker.Enable(Button)) | enable specified button
+[IsDisabled(Button)](ButtonTracker.IsDisabled(Button)) | check if a button is disabled
 
 Remarks:
 
