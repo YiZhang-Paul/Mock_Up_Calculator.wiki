@@ -21,7 +21,7 @@ Description: Scientific calculator type.
 [Add(decimal)](Calculator.Add(decimal)) _(Inherited)_ | add input to calculator input buffer
 [Add(string)](Calculator.Add(string)) _(Inherited)_ | add input to calculator input buffer
 [ChangeAngularUnit()](ScientificCalculator.ChangeAngularUnit()) | rotate between supported angular units
-[CheckTrigonometricKey(string)](ScientificCalculator.CheckTrigonometricKey(string)) | check format of trigonometric operator base on current angular unit
+[CheckTrigonometricKey(string)](ScientificCalculator.CheckTrigonometricKey(string)) | attach angular unit notation to trigonometric operator
 [Clear()](Calculator.Clear()) _(Inherited)_ | clear all input and expressions in calculator
 [ClearInput()](StandardCalculator.ClearInput()) _(Inherited)_ | clear the content of calculator input buffer
 [Evaluate()](StandardCalculator.Evaluate()) _(Inherited)_ | evaluate current expressions/input stored in calculator
