@@ -8,7 +8,7 @@ _input_\<string> | input to be examined
 
 Returns | Description
 :- | :-
-bool | true when input key indicates a value input
+bool | true when _input_ indicates a value input
 
 Remark:
 
