@@ -16,8 +16,8 @@ Examples:
 string[] operators = { "+", "-", "!" };
 var converter = new OperatorConverter(operators, null);
 
-Console.WriteLine(converter.ToValue("+")); //0
-Console.WriteLine(converter.ToValue("-")); //1
-Console.WriteLine(converter.ToValue("!")); //2
-Console.WriteLine(converter.ToValue("%")); //-1
+Console.WriteLine(converter.ToOperator(0)); //"+"
+Console.WriteLine(converter.ToOperator(1)); //"-"
+Console.WriteLine(converter.ToOperator(2)); //"!"
+Console.WriteLine(converter.ToOperator(3)); //null
 ```
