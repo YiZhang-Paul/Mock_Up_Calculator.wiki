@@ -19,5 +19,5 @@ Clear() | erase expression stored in builder
 [AddValue(decimal)](ExpressionBuilder.AddValue(decimal)) | feed a numeric value to builder
 [AddUnary(string)](ExpressionBuilder.AddUnary(string)) | feed a unary operator to builder
 [AddBinary(string)](ExpressionBuilder.AddBinary(string)) | feed a binary operator to builder
-[AddParentheses(string)](ExpressionBuilder.AddParentheses(string)) | feed a parentheses to builder
+[AddParentheses(string)](ExpressionBuilder.AddParentheses(string)) | feed parentheses to builder
 [Build()](ExpressionBuilder.Build()) | build a fully parenthesized expression
