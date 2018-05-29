@@ -11,6 +11,7 @@ To better illustrate the process, we will take the example of a series of input 
 <p align="center">
   <img width="25%" height="25%" src="https://user-images.githubusercontent.com/23227930/40648325-2d41b056-62fc-11e8-9cf5-76164e944e30.png" alt="parse tree" />
 </p>
+
 4. finally, the [evaluator](Evaluator) will traverse the parse tree recursively and calculate result of the expression. 
 
 [Parse Tree]: http://interactivepython.org/runestone/static/pythonds/Trees/ParseTree.html "Parse Tree"
