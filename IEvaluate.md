@@ -1,3 +1,3 @@
 Namespace: ExpressionsClassLibrary
 
-Description: Evaluate expression to get result.
+Description: Evaluates expression to get result.
