@@ -1,6 +1,6 @@
 ### About the Project
 * [Overall Design](Overview "Overview")
-* [Calculator Design](Calculator_Design "Calculator Design")
+* [Calculator Design](Calculator Design "Calculator Design")
 ### Documentation
 * [Modules](Modules "Modules")
 
