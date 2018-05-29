@@ -8,9 +8,9 @@ _input_\<string> | input to be examined
 
 Returns | Description
 :- | :-
-bool | true when input key is an action key
+bool | true when _input_ represents action key
 
-Remark:
+Remarks:
 
 An action key modifies the internal state of calculator/converter and includes, but not limited to: 
 
