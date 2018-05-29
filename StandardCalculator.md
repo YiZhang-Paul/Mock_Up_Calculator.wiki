@@ -21,8 +21,8 @@ Description: Standard calculator type.
 [Add(string)](Calculator.Add(string)) _(Inherited)_ | add input to calculator input buffer
 [Clear()](Calculator.Clear()) _(Inherited)_ | clear all input and expressions in calculator
 [ClearInput()](StandardCalculator.ClearInput()) | clear the content of calculator input buffer
-[IsSpecialKey(string)](StandardCalculator.IsSpecialKey(string)) | check if specified input key is a special key
 [Evaluate()](StandardCalculator.Evaluate()) | evaluate current expressions/input stored in calculator
+[IsSpecialKey(string)](StandardCalculator.IsSpecialKey(string)) | check if specified input key is a special key
 [MemoryClear()](StandardCalculator.MemoryClear()) | clear all values in memory
 [MemoryMinus(int, decimal)](StandardCalculator.MemoryMinus(int,decimal)) | subtract arbitrary value from memory value at specified index
 [MemoryPlus(int, decimal)](StandardCalculator.MemoryPlus(int,decimal)) | add arbitrary value to memory value at specified index
