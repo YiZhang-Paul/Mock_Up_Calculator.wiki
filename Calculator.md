@@ -13,8 +13,8 @@ Input\<string> | data held in calculator input buffer
 
 **Methods** | Usage
 :- | :-
-Clear() | clear the content of calculator input buffer
-Undo() | revoke the most recent modification to calculator input buffer
+[Clear()](Calculator.Clear()) | clear the content of calculator input buffer
+[Undo()](Calculator.Undo()) | revoke the most recent modification to calculator input buffer
 [Add(decimal)](Calculator.Add(decimal)) | add input to calculator input buffer
 [Add(string)](Calculator.Add(string)) | add input to calculator input buffer
 Evaluate() | evaluate current expressions/input stored in calculator
