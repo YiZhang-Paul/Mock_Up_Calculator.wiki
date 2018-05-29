@@ -8,8 +8,8 @@ _input_\<string> | input to be examined
 
 Returns | Description
 :- | :-
-bool | true when input key is a memory key
+bool | true when _input_ indicates a memory key
 
-Remark:
+Remarks:
 
 Memory keys are keys that are specifically designated to the [memory storage](MemoryStorage) of calculators.
