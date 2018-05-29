@@ -1,3 +1,3 @@
 Namespace: UtilityClassLibrary
 
-Description: Tracks buttons' current status (enabled/disabled).
+Description: Tracks current status of button controls (enabled/disabled).
