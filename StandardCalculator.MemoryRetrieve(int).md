@@ -16,4 +16,4 @@ ArgumentOutOfRangeException | _key_ is not a valid index
 
 Remarks:
 
-The method does **NOT** return retrieve value to caller; instead, it will override the content of input buffer with retrieved value after conversion to string.
+The method does **NOT** return retrieved value to caller; instead, it will override the content of input buffer with retrieved value after conversion to string.
