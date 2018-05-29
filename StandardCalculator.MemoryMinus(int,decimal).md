@@ -20,8 +20,8 @@ Examples:
 
 ```cs
 //memory values are [1, 3, 5, 7]
-standardCalculator.MemoryMinus(0, 7); //memory values are now [-6, 3, 5, 7]
-standardCalculator.MemoryMinus(1, 3); //memory values are now [-6, 0, 5, 7]
-standardCalculator.MemoryMinus(-1, 7); //will throw exception
+standardCalculator.MemoryMinus(0, 7);                     //memory values are now [-6, 3, 5, 7]
+standardCalculator.MemoryMinus(1, 3);                     //memory values are now [-6, 0, 5, 7]
+standardCalculator.MemoryMinus(-1, 7);                    //will throw exception
 standardCalculator.MemoryMinus(0, -1 * decimal.MaxValue); //will throw exception
 ```
