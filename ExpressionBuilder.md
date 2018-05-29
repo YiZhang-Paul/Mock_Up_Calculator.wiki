@@ -6,7 +6,6 @@ Description: Builds up math expressions with given input stream.
 **Constructors** | Usage
 :- | :-
 [ExpressionBuilder(IParenthesize)](ExpressionBuilder(IParenthesize)) | Initializes an instance of ExpressionBuilder class with injected services
-[ExpressionBuilder(IParenthesize, string, int)](ExpressionBuilder(IParenthesize,string,int)) | Initializes an instance of ExpressionBuilder class with injected services and a predefined expression
 
 **Properties** | Usage
 :- | :-
