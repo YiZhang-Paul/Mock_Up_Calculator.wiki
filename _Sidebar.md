@@ -1,7 +1,6 @@
 ### About the Project
 * [Overall Design](Overview "Overview")
 ### Documentation
-* [Main Application](Main_Application "Main Application")
 * [Modules](Modules "Modules")
   * [Calculator](Calculators "Calculator")
   * [Converter](Converters "Converter")
