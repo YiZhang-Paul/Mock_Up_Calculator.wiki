@@ -13,8 +13,8 @@ Description: Abstract base class of all calculators.
 
 **Methods** | Usage
 :- | :-
-[Clear()](Calculator.Clear()) | clear all input and expressions in calculator
-[Undo()](Calculator.Undo()) | revoke the most recent modification to calculator input buffer
 [Add(decimal)](Calculator.Add(decimal)) | add input to calculator input buffer
 [Add(string)](Calculator.Add(string)) | add input to calculator input buffer
+[Clear()](Calculator.Clear()) | clear all input and expressions in calculator
 Evaluate() | evaluate current expressions/input stored in calculator
+[Undo()](Calculator.Undo()) | revoke the most recent modification to calculator input buffer
