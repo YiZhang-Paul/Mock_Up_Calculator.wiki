@@ -11,7 +11,7 @@ InputBuffer() | Initializes an instance of InputBuffer class
 :- | :-
 Content\<string> | buffer content represented as string
 Value\<decimal> | numeric value parsed from buffer content
-IsEmpty\<bool> | indicate if buffer is empty
+IsEmpty\<bool> | indicate if the buffer is empty
 [IsDecimal\<bool>](InputBuffer.IsDecimal) | indicate if the buffer holds a decimal value
 IsNegative\<bool> | indicate if the buffer holds a negative value
 
