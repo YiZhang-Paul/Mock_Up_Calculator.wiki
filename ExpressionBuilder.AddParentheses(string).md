@@ -12,4 +12,4 @@ void | this method does not return anything
 
 Exceptions | Cause
 :- | :-
-InvalidOperationException | mismatched parentheses or missing operands/operators in between parentheses
+InvalidOperationException | mismatched parentheses or missing operands/operators between parentheses
