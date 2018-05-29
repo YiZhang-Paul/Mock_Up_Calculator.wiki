@@ -11,9 +11,9 @@ Node() | Initializes an instance of Node class
 **Properties** | Usage
 :- | :-
 [IsOperand\<bool>](Node.IsOperand) | check if node contains an operand
-Left\<INode> | get left child node
-Right\<INode> | get right child node
-Parent\<INode> | get parent node
+Left\<[INode](INode)> | get left child node
+Right\<[INode](INode)> | get right child node
+Parent\<[INode](INode)> | get parent node
 Value\<decimal> | get value held by node
 
 **Methods** | Usage
