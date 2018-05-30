@@ -17,7 +17,7 @@ OnClear(object, EventArgs) | when items on panel are cleared
 
 **Methods** | Usage
 :- | :-
+ClearMessage() | clear text message on panel
 [Extend(int)](ExpandablePanel.Extend(int)) | extend panel to target height
 Shrink() | shrink panel
 [ShowMessage(string)](ExpandablePanel.ShowMessage(string)) | display text message on panel
-ClearMessage() | clear text message on panel
