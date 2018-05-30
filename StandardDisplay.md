@@ -11,8 +11,8 @@ StandardDisplay() | Initializes an instance of StandardDisplay class
 **Properties** | Usage
 :- | :-
 RecentValue\<decimal> | get most recently displayed calculation result
-Expression\<string> | get expression current stored in calculator
-Input\<string> | get content int calculator input buffer
+Expression\<string> | get expression stored in calculator
+Input\<string> | get content in calculator input buffer
 
 **Methods** | Usage
 :- | :-
