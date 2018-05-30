@@ -16,7 +16,7 @@ OnClear(object, EventArgs) _(inherited)_ | when items on panel are cleared
 
 **Properties** | Usage
 :- | :-
-ItemPointer\<int> | current focus item on panel
+ItemPointer\<int> | current focused item on panel
 Items\<T[]> | all items on panel
 
 **Methods** | Usage
