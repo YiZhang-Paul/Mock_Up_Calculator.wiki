@@ -19,5 +19,5 @@ Input\<string> | get content in calculator input buffer
 Clear() | clear all displayed content
 [DisplayError(string)](StandardDisplay.DisplayError(string)) | display error message
 [DisplayExpression(string, IFormatter)](StandardDisplay.DisplayExpression(string,IFormatter)) | display expression stored in calculator
-[DisplayResult(string, IFormatter)](StandardDisplay.DisplayResult(string,IFormatter)) | display calculation value
+[DisplayResult(string, IFormatter)](StandardDisplay.DisplayResult(string,IFormatter)) | display calculation result
 [RefreshDisplay(IFormatter)](StandardDisplay.RefreshDisplay(IFormatter)) | refresh display
