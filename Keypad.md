@@ -35,4 +35,4 @@ DisableAllKeys() | disable all keys on key pad
 EnableAllKeys() | enable all keys on key pad
 [EnableValidKeys()](Keypad.EnableValidKeys()) | enable all keys with the exception of memory keys when calculator memory is empty
 [LeaveBasicKeysOn()](Keypad.LeaveBasicKeysOn()) | disable all keys with the exception of basic keys
-[LeaveMemoryKeyOn()](Keypad.LeaveMemoryKeyOn()) | disable all keys with the exception of memory keys
+[LeaveMemoryKeyOn()](Keypad.LeaveMemoryKeyOn()) | disable all keys with the exception of memory toggle key
