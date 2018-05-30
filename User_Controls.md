@@ -29,4 +29,3 @@ Name | Type | Description
 [SidePanel](SidePanel "Side Panel") | Class | side bar with menu options
 [StandardDisplay](StandardDisplay "Standard Display") | Class | basic calculator/converter output display
 [StandardKeypad](StandardKeypad "Standard Keypad") | Class | standard calculator keypad
-[UIHelper](UIHelper "UI Helper") | Class | library of generic methods used by user controls
