@@ -11,11 +11,11 @@ Full list of WM_NCHITTEST return code is shown below:
 
 Code | Description
 :- | :-
-10 | HTLEFT
-11 | HTRIGHT
-12 | HTTOP
-13 | HTTOPLEFT
-14 | HTTOPRIGHT
-15 | HTBOTTOM
-16 | HTBOTTOMLEFT
-17 | HTBOTTOMRIGHT
+10 | **HTLEFT**
+11 | **HTRIGHT**
+12 | **HTTOP**
+13 | **HTTOPLEFT**
+14 | **HTTOPRIGHT**
+15 | **HTBOTTOM**
+16 | **HTBOTTOMLEFT**
+17 | **HTBOTTOMRIGHT**
