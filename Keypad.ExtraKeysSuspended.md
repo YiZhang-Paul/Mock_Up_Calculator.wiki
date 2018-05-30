@@ -8,7 +8,7 @@ bool | true when extra keys are disabled
 
 Remarks:
 
-Extra keys includes:
+Extra keys include:
 1. calculator memory keys 
 
    * memory plus;
