@@ -11,7 +11,7 @@ Remarks:
 Basic keys include:
 
 1. numeric keys 0 to 9;
-2. equal sign "="
+2. equal sign key ("=")
 3. clear input key
 4. clear all key
 5. undo key
