@@ -2,24 +2,31 @@ Classes in User Control Class Library are user control components that are used 
 
 Name | Type | Description
 :- | :- | :-
-[IResizable](IResizable "IResizable Interface") | Interface | resizable interface
-[IResize](IResize "IResize Interface") | Interface | resizer interface
+[ICalculatorDisplay](ICalculatorDisplay "ICalculatorDisplay Interface") | Interface | calculator display interface
+[IDisplayPanel](IDisplayPanel "IDisplayPanel Interface") | Interface | display panel interface
+[IExpandable](IExpandable "IExpandable Interface") | Interface | expandable interface
+[IHelper](IHelper "IHelper Interface") | Interface | helper interface
+[IHistoryItem](IHistoryItem "IHistoryItem Interface") | Interface | history item interface
+[IHistoryItemDisplay](IHistoryItemDisplay "IHistoryItemDisplay Interface") | Interface | history item display interface
+[IItemDisplay\<T>](IItemDisplay<T> "IItemDisplay Interface") | Interface | item display interface
 [IKeypad](IKeypad "IKeypad Interface") | Interface | keypad interface
-[IMenu](IMenu "IMenu Interface") | Interface | menu interface
-[ISidePanel](ISidePanel "ISidePanel Interface") | Interface | side panel interface
 [IMemoryItem](IMemoryItem "IMemoryItem Interface") | Interface | memory item interface
 [IMemoryItemDisplay](IMemoryItemDisplay "IMemoryItemDisplay Interface") | Interface | memory item display interface
+[IMenu](IMenu "IMenu Interface") | Interface | menu interface
+[IResizable](IResizable "IResizable Interface") | Interface | resizable interface
+[IResize](IResize "IResize Interface") | Interface | resizer interface
 [IScientificKeypad](IScientificKeypad "IScientificKeypad Interface") | Interface | scientific keypad interface
-[IItemDisplay\<T>](IItemDisplay<T> "IItemDisplay Interface") | Interface | item display interface
-[IHistoryItemDisplay](IHistoryItemDisplay "IHistoryItemDisplay Interface") | Interface | history item display interface
-[IHistoryItem](IHistoryItem "IHistoryItem Interface") | Interface | history item interface
-[IHelper](IHelper "IHelper Interface") | Interface | helper interface
-[IExpandable](IExpandable "IExpandable Interface") | Interface | expandable interface
-[IDisplayPanel](IDisplayPanel "IDisplayPanel Interface") | Interface | display panel interface
-[ICalculatorDisplay](ICalculatorDisplay "ICalculatorDisplay Interface") | Interface | calculator display interface
-[]( "") | Class | 
-[]( "") | Class | 
-[]( "") | Class | 
-[]( "") | Class | 
-[]( "") | Class | 
-[]( "") | Class | 
+[ISidePanel](ISidePanel "ISidePanel Interface") | Interface | side panel interface
+[ExpandablePanel](ExpandablePanel "Expandable Panel") | Class | panel that can extend/shrink on vertical direction
+[HistoryItem](HistoryItem "History Item") | Class | display an expression stored in calculator history
+[HistoryPanel](HistoryPanel "History Panel") | Class | display all available history items
+[ItemDisplayPanel\<T>](ItemDisplayPanel<T> "Item Display Panel") | Class | expandable panel that can display information
+[Keypad](Keypad "Keypad") | Class | calculator/converter keypad
+[MemoryItem](MemoryItem "Memory Item") | Class | display a value stored in calculator memory and provide options to modify the value
+[MemoryPanel](MemoryPanel "Memory Panel") | Class | display all available memory items
+[Resizer](Resizer "Resizer") | Class | allow border-less forms to be resized
+[ScientificKeypad](ScientificKeypad "Scientific Keypad") | Class | scientific calculator keypad
+[SidePanel](SidePanel "Side Panel") | Class | side bar with menu options
+[StandardDisplay](StandardDisplay "Standard Display") | Class | basic calculator/converter output display
+[StandardKeypad](StandardKeypad "Standard Keypad") | Class | standard calculator keypad
+[UIHelper](UIHelper "UI Helper") | Class | library of generic methods used by user controls
