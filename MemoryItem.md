@@ -18,9 +18,9 @@ OnSelect(object, EventArgs) | when memory item is selected
 
 **Properties** | Usage
 :- | :-
-[Key\<int>](MemoryItem.Key) | index of stored value in calculator memory
-RawValue\<decimal> | original value stored in memory item
-FormattedValue\<string> | formatted, more human-readable value for display
+[Key\<int>](MemoryItem.Key) | get index of stored value in calculator memory
+RawValue\<decimal> | get original value stored in memory item
+FormattedValue\<string> | get formatted, more human-readable value for display
 
 **Methods** | Usage
 :- | :-
