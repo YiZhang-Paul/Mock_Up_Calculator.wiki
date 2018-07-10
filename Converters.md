@@ -4,5 +4,5 @@ Name | Type | Description
 :- | :- | :-
 [IOperatorConverter](IOperatorConverter "IOperatorConverter Interface") | Interface | operator converter interface
 [IUnitConverter](IUnitConverter "IUnitConverter Interface") | Interface | unit converter interface
+[UnitConverter](UnitConverter "Unit Converter") | Abstract Class | abstract base class of all unit converters
 [OperatorConverter](OperatorConverter "Operator Converter") | Class | provide mappings between operators and numeric values
-[UnitConverter](UnitConverter "Unit Converter") | Class | conversion between measuring units
