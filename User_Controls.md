@@ -3,6 +3,7 @@ Classes in User Control Class Library are user control components that are used 
 Name | Type | Description
 :- | :- | :-
 [ICalculatorDisplay](ICalculatorDisplay "ICalculatorDisplay Interface") | Interface | calculator display interface
+[IConverterDisplay](IConverterDisplay "IConverterDisplay Interface") | Interface | converter display interface
 [IDisplayPanel](IDisplayPanel "IDisplayPanel Interface") | Interface | display panel interface
 [IExpandable](IExpandable "IExpandable Interface") | Interface | expandable interface
 [IHelper](IHelper "IHelper Interface") | Interface | helper interface
