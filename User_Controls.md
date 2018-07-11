@@ -18,7 +18,8 @@ Name | Type | Description
 [IResize](IResize "IResize Interface") | Interface | resizer interface
 [IScientificKeypad](IScientificKeypad "IScientificKeypad Interface") | Interface | scientific keypad interface
 [ISidePanel](ISidePanel "ISidePanel Interface") | Interface | side panel interface
-[BasicKeypad](BasicKeypad "Basic Keypad") | Class | basic numeric keypad 
+[BasicKeypad](BasicKeypad "Basic Keypad") | Class | basic numeric keypad
+[ConverterDisplay](ConverterDisplay "Converter Display") | Class | converter output display
 [ExpandablePanel](ExpandablePanel "Expandable Panel") | Class | panel that can extend/shrink on vertical direction
 [HistoryItem](HistoryItem "History Item") | Class | display an expression stored in calculator history
 [HistoryPanel](HistoryPanel "History Panel") | Class | display all available history items
@@ -29,5 +30,5 @@ Name | Type | Description
 [Resizer](Resizer "Resizer") | Class | allow border-less forms to be resized
 [ScientificKeypad](ScientificKeypad "Scientific Keypad") | Class | scientific calculator keypad
 [SidePanel](SidePanel "Side Panel") | Class | side bar with menu options
-[StandardDisplay](StandardDisplay "Standard Display") | Class | basic calculator/converter output display
+[StandardDisplay](StandardDisplay "Standard Display") | Class | basic calculator output display
 [StandardKeypad](StandardKeypad "Standard Keypad") | Class | standard calculator keypad
