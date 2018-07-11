@@ -17,6 +17,7 @@ Name | Type | Description
 [IResize](IResize "IResize Interface") | Interface | resizer interface
 [IScientificKeypad](IScientificKeypad "IScientificKeypad Interface") | Interface | scientific keypad interface
 [ISidePanel](ISidePanel "ISidePanel Interface") | Interface | side panel interface
+[BasicKeypad](BasicKeypad "Basic Keypad") | Class | basic numeric keypad 
 [ExpandablePanel](ExpandablePanel "Expandable Panel") | Class | panel that can extend/shrink on vertical direction
 [HistoryItem](HistoryItem "History Item") | Class | display an expression stored in calculator history
 [HistoryPanel](HistoryPanel "History Panel") | Class | display all available history items
