@@ -10,7 +10,7 @@ ExchangeRateLoader(string) | Initializes an instance of ExchangeRateLoader class
 **Properties** | Usage
 :- | :-
 Base\<string> | base currency used for exchange rate
-Rates\<IEnumerable<Tuple<string, decimal>>> | currency exchange rates based on base currency
+Rates\<IEnumerable<Tuple<string, decimal>>> | currency exchange rates in relation to base currency
 
 **Methods** | Usage
 :- | :-
