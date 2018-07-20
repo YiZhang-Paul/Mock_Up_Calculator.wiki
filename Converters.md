@@ -6,4 +6,5 @@ Name | Type | Description
 [IOperatorConverter](IOperatorConverter "IOperatorConverter Interface") | Interface | operator converter interface
 [IUnitConverter](IUnitConverter "IUnitConverter Interface") | Interface | unit converter interface
 [UnitConverter](UnitConverter "Unit Converter") | Abstract Class | abstract base class of all unit converters
+[CurrencyCodeConverter](CurrencyCodeConverter "Currency Code Converter") | Class  | provide mappings between currency codes and country codes
 [OperatorConverter](OperatorConverter "Operator Converter") | Class | provide mappings between operators and numeric values
