@@ -1,4 +1,4 @@
-Namespace: ConverterClassLibrary 
+Namespace: ConverterClassLibrary  
 Implements: [ICurrencyCodeConverter](ICurrencyCodeConverter)
 
 Description: Provides mappings between ISO three-letter currency codes (e.g. CAD, USD) to ISO two-letter country codes (e.g US, CA, CN).
