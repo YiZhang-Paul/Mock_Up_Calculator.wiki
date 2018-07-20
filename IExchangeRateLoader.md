@@ -1,3 +1,3 @@
 Namespace: WebContentClassLibrary
 
-Description: Load exchange rate for future consumption.
+Description: Load currency exchange rate for future consumption.
