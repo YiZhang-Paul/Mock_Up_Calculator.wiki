@@ -22,10 +22,10 @@
 
   \- a collection of user-defined controls (e.g, numerical keypad, output display, etc);
 
-* [Utility](Utility "Utilities")
+* [Utility](Utility "Utility")
 
   \- class library for generic tasks;
 
-* [Web Content](WebContent "Web Content")
+* [Web Content](Web_Content "Web Content")
 
   \- provides web related services.
